@@ -1,0 +1,6 @@
+#!name=Family Sync Publisher
+#!desc=Encrypt Proxy and publish to Gist
+
+[Script]
+family-sync-publish = type=event,event-name=profile-reloaded,script-path=sync.js,engine=webview,timeout=60
+family-sync-manual = type=generic,script-path=sync.js,engine=webview,timeout=60

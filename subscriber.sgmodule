@@ -1,0 +1,5 @@
+#!name=Family Sync Subscriber
+#!desc=Decrypt and apply Proxy from Gist
+
+[Script]
+family-sync-poll = type=cron,cronexp="0 4 * * *",script-path=sync.js,engine=webview,timeout=60
